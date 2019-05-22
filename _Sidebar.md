@@ -1,2 +1,2 @@
-[Home](Home.md)
-[A Test](A Test.md)
+- [Home](Home.md)
+- [A Test](A-Test.md)
