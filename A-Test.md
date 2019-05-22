@@ -2,8 +2,10 @@
 
 This is a test page. :)
 
-[[_TOC_]]
+- [Top Header](#top-header)
+  - [1. Heading 1](#1-heading-1)
+  - [2. Heading 2](#2-heading-2)
 
-## Heading 1
+## 1. Heading 1
 
-## Heading 2
+## 2. Heading 2
